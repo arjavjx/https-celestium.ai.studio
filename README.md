@@ -39,6 +39,7 @@ cd celestium
 - [NASA/JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/)
 
 ## Author
+AARJAV JAIN
 
 <!-- TODO: your name / team and GitHub profile link -->
 
