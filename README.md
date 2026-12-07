@@ -18,6 +18,8 @@ CELESTIUM is a web-based workbench for analysing deep-space missions. It combine
 - **JPL Horizons ephemerides:** planetary and body positions from NASA/JPL data
 - **Mission analysis:** a unified workspace for studying mission scenarios
 
+https://github.com/user-attachments/assets/4de9c13d-c8c6-4494-99e4-a86d36f02c63
+
 ## Getting Started
 
 Open the live demo: https://celestium.ai.studio
